@@ -140,3 +140,27 @@ Zet in je bio de link naar de App Store: https://apps.apple.com/app/eilandrijk-s
 | **Apple Search Ads** | Kosten per download (CPI) |
 
 **Vuistregel:** kost een download via advertenties meer dan wat een gemiddelde speler oplevert, dan schaal je niet op maar verbeter je eerst je video's, screenshots of teksten.
+
+---
+
+## 7. Starten zonder volgers: WhatsApp eerst, dan TikTok
+
+**Waarom:** je eerste 20–50 downloads en je eerste reviews komen bijna altijd uit je eigen netwerk. Dat netwerk zit bij jou op WhatsApp. TikTok is het enige grote kanaal waar je **zonder volgers** veel mensen kunt bereiken (de Voor jou-pagina), dus daar bouw je daarna op.
+
+### WhatsApp: drie lagen
+1. **Persoonlijk** (10–20 mensen die je goed kent): één voor één, met naam. Persoonlijk werkt veel beter dan een groepsbericht.
+2. **WhatsApp-status**: het story-plaatje + een korte zin. Plaats op dag 1, dag 3 en dag 7 (iets nieuws, bijv. een screenshot van je eerste review).
+3. **Groepen** (klas, studie, familie, sport): één bericht per groep, niet vaker.
+
+**Vraag concreet:** "download", "laat een review achter" en "stuur hem door naar iemand die van strategie houdt". Mensen helpen graag als je zegt wát je nodig hebt.
+
+### TikTok vanaf nul
+- Post **elke dag of om de dag** 2–3 weken lang. Volgers zijn niet nodig: elke video krijgt een kans op de Voor jou-pagina.
+- Eerste 2 seconden: een vraag of actie ("Lukt jou dit op Meester?").
+- Maak een **serie**: "Dag 1 als game-developer naast mijn studie", "Dag 2 …". Series houden mensen vast.
+- Reageer op elke reactie, liefst met een **video-antwoord**.
+
+### Gratis bereik buiten social media
+- **Je hogeschool / pabo**: studentenblad, nieuwsbrief, Instagram van de opleiding. Mail de communicatieafdeling: "Student maakt eigen game".
+- **Lokale krant / huis-aan-huisblad**: zij zoeken lokale verhalen. Een kort persbericht + plaatje is genoeg.
+- **Reddit** (Engels): r/iosgaming, r/IndieGaming, r/StrategyGames, zodra de app in de VS-winkel staat.
