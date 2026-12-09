@@ -51,7 +51,7 @@ Vink af wat klaar is. Bij elke stap staat wie wat doet.
 
 ## 7. Beslissingen – jij
 - [ ] KvK-check doen op kvk.nl ("Moet ik mij inschrijven?")
-- [ ] DSA: handelaar (trader) ja, en welk adres, telefoon en e-mail je openbaar zet
+- [x] DSA: handelaar (trader) – goedgekeurd op 9 december 2026
 - [x] Supportpagina staat op openbaar (controleren in een privévenster)
 
 ## 8. De App Store-pagina invullen – jij, met hulp van Claude
