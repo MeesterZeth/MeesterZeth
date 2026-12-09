@@ -21,7 +21,7 @@ export const CONFIG = {
   useTestAds: false,
   // Eigen AdMob-advertentieblokken (Eilandrijk, iOS)
   admobRewardedIOS: 'ca-app-pub-8082305216822147/6580240157', // "Startgoud" (Beloond) – AdMob-app gekoppeld aan App Store
-  admobInterstitialIOS: 'ca-app-pub-8082305216822147/2024315416', // "Tussen levels" (Interstitial)
+  admobInterstitialIOS: 'ca-app-pub-8082305216822147/4668392683', // "Tussen levels" (Interstitial) – AdMob-app gekoppeld aan App Store
   // Google-testadvertenties (worden gebruikt zolang useTestAds true is)
   testRewardedIOS: 'ca-app-pub-3940256099942544/1712485313',
   testInterstitialIOS: 'ca-app-pub-3940256099942544/4411468910',

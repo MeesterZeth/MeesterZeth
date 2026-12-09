@@ -81,3 +81,9 @@ Vink af wat klaar is. Bij elke stap staat wie wat doet.
 - [ ] Controleren: https://meesterzeth.github.io/app-ads.txt
 - [ ] Bij update 1.0.4: **Marketing URL** in App Store Connect op `https://meesterzeth.github.io`
 - [ ] AdMob → Apps → Eilandrijk → app-ads.txt → **Controleren op updates**
+
+## AdMob: overstap naar de gekoppelde app (in update 1.0.4)
+- [x] Nieuwe codes in de app: App-ID `~9808204573`, Startgoud `/6580240157`, Tussen levels `/4668392683`
+- [ ] Update 1.0.4 uploaden en live zetten
+- [ ] Daarna in AdMob de oude app "Eilandrijk" (`~6234576059`) verbergen
+- [ ] Bij de nieuwe app op **App laten verifiëren** klikken (na app-ads.txt + Marketing URL)
