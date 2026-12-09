@@ -20,7 +20,7 @@ export const CONFIG = {
   // klikken op je eigen echte reclame kan je AdMob-account in de problemen brengen).
   useTestAds: false,
   // Eigen AdMob-advertentieblokken (Eilandrijk, iOS)
-  admobRewardedIOS: 'ca-app-pub-8082305216822147/2710711129', // "Startgoud" (Beloond)
+  admobRewardedIOS: 'ca-app-pub-8082305216822147/6580240157', // "Startgoud" (Beloond) – AdMob-app gekoppeld aan App Store
   admobInterstitialIOS: 'ca-app-pub-8082305216822147/2024315416', // "Tussen levels" (Interstitial)
   // Google-testadvertenties (worden gebruikt zolang useTestAds true is)
   testRewardedIOS: 'ca-app-pub-3940256099942544/1712485313',

@@ -6,7 +6,7 @@ set -e
 cd "$(dirname "$0")/.."
 
 # Google AdMob app-ID van Eilandrijk (iOS)
-ADMOB_APP_ID="ca-app-pub-8082305216822147~6234576059"
+ADMOB_APP_ID="ca-app-pub-8082305216822147~9808204573"
 
 PLIST="ios/App/App/Info.plist"
 PBX="ios/App/App.xcodeproj/project.pbxproj"
