@@ -73,3 +73,11 @@ Vink af wat klaar is. Bij elke stap staat wie wat doet.
 - Reviews lezen en beantwoorden
 - Feedback verzamelen en naar Claude sturen voor updates
 - Inkomsten bijhouden voor de belastingaangifte
+
+## AdMob app-ads.txt
+- [ ] Repository `MeesterZeth.github.io` aanmaken op GitHub (openbaar)
+- [ ] `website/app-ads.txt`, `website/index.html` en `website/icon.png` uploaden
+- [ ] Settings → Pages → Deploy from branch `main` / root
+- [ ] Controleren: https://meesterzeth.github.io/app-ads.txt
+- [ ] Bij update 1.0.4: **Marketing URL** in App Store Connect op `https://meesterzeth.github.io`
+- [ ] AdMob → Apps → Eilandrijk → app-ads.txt → **Controleren op updates**
